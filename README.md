@@ -63,12 +63,6 @@ cd ./examples/transcipher/main.go
 go run main.go --mode=benchmark
 ```
 
-## Paper
-For a detailed description of the framework, please refer to our paper:
-
-Chao Niu, Zhicong Huang, Zhaomin Yang, Yi Chen, Liang Kong, Cheng Hong and Tai Wei. 2025. **XBOOT: Free-XOR Gates for CKKS with
-Applications to Transciphering** IACR Transactions on Cryptographic Hardware and Embedded Systems, 2025(4), xx-xx. \[[Link](TODO)\] \[[DOI](TODO)\]
-
 ## References
 [1] "Lattigo v6" Online: https://github.com/tuneinsight/lattigo Aug, 2024.
 
