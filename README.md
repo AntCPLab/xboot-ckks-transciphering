@@ -70,5 +70,5 @@ go run main.go --mode=benchmark
 The client-side symmetric encryption function and the FHE key schedule evaluation are not currently included.
 
 ## License
-Lattigo is licensed under the Apache 2.0 License. See [LICENSE](https://github.com/tuneinsight/lattigo/blob/master/LICENSE).
+AntCPLab's original XBOOT code and documentation are licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Upstream Lattigo remains under Apache License 2.0 (`LICENSE-UPSTREAM` and `NOTICE`).
 
